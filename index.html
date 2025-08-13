@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradiente VwapBands - MetaTrader 5</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <div class="container">
+        <div class="content-wrapper">
+            <div class="left-section">
+                <div class="brand-image">
+                    <img src="images/Gradiente VwapBands Lead.png" alt="Gradiente VwapBands - MetaTrader 5" class="main-brand-image">
+                </div>
+            </div>
+            
+            <div class="right-section">
+                <div class="form-container">
+                    <div class="form-header">
+                        <h2>Faça seu Cadastro</h2>
+                        <p>Receba acesso ao Robô Gradiente VwapBands</p>
+                    </div>
+                    
+                    <form id="leadForm" class="lead-form">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo</label>
+                            <input type="text" id="nome" name="nome" placeholder="Fulado de Tal" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="whatsapp">WhatsApp</label>
+                            <input type="tel" id="whatsapp" name="whatsapp" placeholder="(11) 99999-9999" required>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <span>Cadastrar</span>
+                            <div class="btn-loader" style="display: none;">
+                                <div class="spinner"></div>
+                            </div>
+                        </button>
+                    </form>
+                    
+                    <div class="form-footer">
+                        <p>✓ Acesso imediato após cadastro</p>
+                        <p>✓ Exclusivo para contas DEMO</p>
+                        <p>✓ Sem compromisso</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>🎉 Cadastro Realizado com Sucesso!</h3>
+            </div>
+            <div class="modal-body">
+                <p>Obrigado por fazer o download do nosso</p>
+                <p>Robô Gradiente VwapBands para MetaTrader 5.</p>
+                <p style="margin-top: 15px; font-size: 0.9rem; color: #9ca3af;">
+                    💡 <strong>Dica:</strong> Se o download não iniciar automaticamente, 
+                    <a href="https://drive.google.com/uc?export=download&id=1ZvKsqCHtwUqO_zhRyZkEzGbTSTG3-tXi" 
+                       target="_blank" style="color: #4ade80; text-decoration: underline;">clique aqui</a> 
+                    para baixar manualmente.
+                </p>
+            </div>
+            <div class="modal-footer">
+                <button onclick="closeModal()" class="modal-btn">Fechar</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
